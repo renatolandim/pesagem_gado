@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pesagem do Gado</string>
+    <string name="title_activity_main">Pesagem do Gado</string>
+    <string name="package_name">br.com.renatolandim.pesagemgado</string>
+    <string name="custom_url_scheme">br.com.renatolandim.pesagemgado</string>
+</resources>
